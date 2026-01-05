@@ -1,0 +1,7 @@
+# Ignore binaries and local tools
+minikube-linux-amd64
+
+# Ignore OS / editor noise
+*.log
+*.tmp
+.DS_Store
